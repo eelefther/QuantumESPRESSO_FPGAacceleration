@@ -13,6 +13,7 @@ This project focuses on accelerating computational bottlenecks of Quantum ESPRES
   * `vloc_psi_k` function
 * **Target Hardware**: **Xilinx Alveo U200** Acceleration Card
 * **Development Tools**: Xilinx Vitis & Vitis HLS
+* **Host & Verification**: Implemented host-side execution and test/verification logic (`host.cpp`, `vloc_host.cpp`) to run and check the kernels against reference behavior.
 
 ---
 
