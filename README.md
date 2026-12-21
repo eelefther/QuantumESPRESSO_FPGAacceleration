@@ -14,7 +14,7 @@ This project focuses on accelerating computational bottlenecks of Quantum ESPRES
 * **Target Hardware**: **Xilinx Alveo U200** Acceleration Card
 * **Development Tools**: Xilinx Vitis & Vitis HLS
 * **Host & Verification**: Built upon Xilinx Vitis host templates (`host.cpp` for `fftfunc.c`, `vloc_host.cpp` for `vlocpsi.c`), integrating the custom HLS kernels and implementing the execution and verification logic against reference outputs.
-* 
+
 ---
 
 ## 🚀 Performance & Results
